@@ -1,6 +1,6 @@
 ### Hi, I'm Jimmy 👋
 
-Product leader on a journey to become an AI builder. Not an expert, always learning 🚀
+Product leader on a journey to become an AI builder. not an expert, always learning 🚀
 
 **🛠️ Building**
 
